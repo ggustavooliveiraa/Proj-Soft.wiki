@@ -2,7 +2,7 @@
 
 ## 1. Storyboard
 
-O storyboard apresenta a sequência de telas desenvolvida para representar o fluxo principal (caminho feliz) do caso de uso **"Assinar Plano de Refeições"** da plataforma **Minha Refeição**.
+O storyboard apresenta a sequência de telas desenvolvida para representar o fluxo principal do caso de uso **"Assinar Plano de Refeições"** da plataforma **Minha Refeição**.
 
 O fluxo representa o processo completo de contratação de uma assinatura, desde a identificação do assinante até a confirmação da assinatura.
 
