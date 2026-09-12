@@ -82,10 +82,9 @@ Essas classes foram identificadas a partir dos principais elementos e responsabi
 
 A elaboração da entrega foi dividida entre os integrantes do grupo da seguinte forma:
 
-- **[Nome do integrante 1]:** [responsabilidade]
-- **[Nome do integrante 2]:** [responsabilidade]
-- **[Nome do integrante 3]:** [responsabilidade]
-- **[Nome do integrante 4]:** [responsabilidade]
+- Gustavo Domingues: (responsabilidade)
+- Valter Augusto: (responsabilidade)
+
 
 ---
 
