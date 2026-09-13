@@ -1,8 +1,8 @@
 # N1 - Entrega 1 - Protótipo (Sequência de Telas) e Lista de Classes Candidatas
 
 ## Nomes:
-##Gustavo Domingues - RA: 10743453
-##Valter Augusto - RA: 10736233
+## Gustavo Domingues - RA: 10743453
+## Valter Augusto - RA: 10736233
 
 
 ## 1. Storyboard
