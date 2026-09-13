@@ -92,4 +92,4 @@ A elaboração da entrega foi dividida entre os integrantes do grupo da seguinte
 
 O vídeo apresenta o storyboard e o fluxo de navegação do protótipo, além da explicação das atividades realizadas por cada integrante do grupo.
 
-🎥 **[Assistir ao vídeo da apresentação]([COLOQUE AQUI O LINK DO YOUTUBE])**
+🎥 https://youtu.be/P-9DP-OpjdQ
