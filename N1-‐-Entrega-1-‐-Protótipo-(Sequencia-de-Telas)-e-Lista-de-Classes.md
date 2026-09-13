@@ -1,7 +1,10 @@
 # N1 - Entrega 1 - Protótipo (Sequência de Telas) e Lista de Classes Candidatas
+
 ## Nomes:
 Gustavo Domingues - RA: 10743453
 Valter Augusto - RA: 10736233
+
+
 ## 1. Storyboard
 
 O storyboard apresenta a sequência de telas desenvolvida para representar o fluxo principal do caso de uso **"Assinar Plano de Refeições"** da plataforma **Minha Refeição**.
