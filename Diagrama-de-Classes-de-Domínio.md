@@ -1,5 +1,10 @@
 # Diagrama de Classes de Domínio
 
+#Nomes:
+**Gustavo Domingues - RA: 10743453
+
+**Valter Augusto - RA: 10736233
+
 ## 1. Introdução
 
 O Diagrama de Classes de Domínio representa os principais conceitos existentes no cenário de uso **“Assinar Plano de Refeições”**, da plataforma **Minha Refeição**.
