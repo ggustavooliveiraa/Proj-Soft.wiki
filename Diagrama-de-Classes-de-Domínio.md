@@ -1,9 +1,8 @@
 # Diagrama de Classes de Domínio
 
-#Nomes:
-**Gustavo Domingues - RA: 10743453
-
-**Valter Augusto - RA: 10736233
+## Nomes:
+## Gustavo Domingues - RA: 10743453
+## Valter Augusto - RA: 10736233
 
 ## 1. Introdução
 
